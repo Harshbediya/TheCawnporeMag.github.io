@@ -5,7 +5,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Open Source | The Cawnpore</title>
-  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <meta name="description"
+    content="Join our open source initiative to help build The Cawnpore Magazine's digital platform.">
+  <meta property="og:title" content="Open Source - The Cawnpore Magazine | Contribute to Our Project">
+  <meta property="og:description" content="Join our open source initiative to help build our digital platform.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thecawnporemag.github.io/open-source.html">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon" alt="The Cawnpore Magazine logo">
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,10 +20,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-     <!-- Back Button (Fixed Top-Left Corner) -->
-    <button
-      onclick="history.back()"
-      style="
+  <!-- Back Button (Fixed Top-Left Corner) -->
+  <button onclick="history.back()" style="
         position: fixed;
         top: 70px;
         left: 20px;
@@ -30,10 +34,9 @@
         cursor: pointer;
         font-weight: bold;
         box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
-      "
-    >
-      ← Back
-    </button>
+      ">
+    ← Back
+  </button>
 </head>
 
 <body>
@@ -77,16 +80,13 @@
   <div class="circle"></div>
   <div class="circle"></div>
   <div class="circle"></div>
-=======
+  =======
 
   <!-- Scroll Progress Bar -->
 
   <div class="progress-container">
     <div class="progress-bar" id="progressBar"></div>
   </div>
-
-
-
 
   <!-- Navbar -->
   <section class="header">
@@ -141,17 +141,14 @@
 
   <!-- Logos -->
   <section class="listings" style="text-align: center; margin-bottom: 40px;">
-  <h3>Open Source Proudly Powered By:</h3>
-  <div class="listing-images" style="margin-top: 10px;">
-    <a href="https://gssoc.girlscript.tech" target="_blank">
-      <img
-        src="gssoc_logo.jpeg"
-        alt="GSSoC 2025 Logo"
-        class="gssoc-logo"
-        style="max-width: 90px; transition: transform 0.3s ease;" />
-    </a>
-  </div>
-</section>
+    <h3>Open Source Proudly Powered By:</h3>
+    <div class="listing-images" style="margin-top: 10px;">
+      <a href="https://gssoc.girlscript.tech" target="_blank">
+        <img src="gssoc_logo.jpeg" alt="GirlScript Summer of Code 2025 logo" class="gssoc-logo"
+          style="max-width: 90px; transition: transform 0.3s ease;" />
+      </a>
+    </div>
+  </section>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -301,7 +298,7 @@
 
     }
     // Update the year in the footer
-document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 
